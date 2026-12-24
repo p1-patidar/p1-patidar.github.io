@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Pawan Patidar video portfolio</title>
+<meta name="claude:search" content="A video editor's portfolio page. It opens with a festival film that plays on the page, then shows event films, viral reels, brand videos for PresencePilot and long YouTube tutorials as covers that link to the published videos. Marigold and maroon, with tools and contact at the end. Also called a showreel or work samples page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Mukta:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;--gold:#ffc222;--ink:#231015;--wine:#5e1730;--paper:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Mukta,"Noto Sans Devanagari",sans-serif;overflow-x:clip}
+section,header,footer{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+section>*,header>*,footer>*{max-width:1200px;margin-inline:auto}
+h1,h2,h3,.n{font-family:"Baloo 2",Mukta,sans-serif;line-height:1.08;margin:0}
+h1{font-size:clamp(38px,5.4vw,60px);font-weight:800}
+h2{font-size:clamp(29px,3.6vw,42px);font-weight:800}
+h3{font-size:19px;font-weight:700;line-height:1.2}
+p{margin:10px 0 0;max-width:64ch}
+a{color:inherit}
+a:focus-visible,video:focus-visible{outline:3px solid var(--wine);outline-offset:3px}
+header{background:var(--gold)}
+.top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,5vw,72px);align-items:center}
+.top video{width:100%;max-width:380px;justify-self:end;aspect-ratio:9/16;border-radius:18px;background:#000;display:block}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;margin:28px 0;max-width:520px}
+.n{font-size:clamp(30px,3.6vw,42px);font-weight:800;color:var(--wine);display:block}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btns a{min-height:46px;padding:10px 20px;border-radius:99px;background:var(--wine);color:#fff;text-decoration:none;font-weight:600}
+.btns a+a{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.note{font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 20px;margin-top:28px}
+.wide{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{text-decoration:none;display:block}
+.card img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;display:block;background:#ddd}
+.wide .card img{aspect-ratio:16/9}
+.card h3{margin-top:12px}.card:hover h3{text-decoration:underline}
+.card b{display:block;font-weight:600;color:var(--wine)}
+.card span{font-size:15px;line-height:1.4;display:block}
+.dark{background:var(--wine);color:#fff}.dark .card b{color:var(--gold)}.dark a:focus-visible{outline-color:var(--gold)}
+.do{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:24px}
+footer{background:var(--gold)}
+@media(max-width:820px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.wide,.do{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.top{grid-template-columns:minmax(0,1fr)}.top video{justify-self:center;max-width:320px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><div class="top"><div>
+<h1>Pawan Patidar, video editor</h1>
+<p>Based in Indore. Reels, festival and event films, brand videos and long YouTube videos, made since 2019: story, cut, music, sound, colour, captions and cover.</p>
+<div class="nums"><div><span class="n">22.7 lakh</span>views on one reel</div><div><span class="n">33 lakh+</span>views on Instagram reels</div><div><span class="n">770+</span>Instagram reels</div><div><span class="n">1,300+</span>YouTube videos</div></div>
+<div class="btns"><a href="#events">See event films</a><a href="#contact">Contact</a></div>
+</div><div style="display:grid"><video id="film" controls playsinline preload="metadata" poster="img/film.jpg" src="film.mp4" aria-label="Govardhan Puja festival film"></video></div></div>
+<p class="note">Playing here: Govardhan Puja in my village, one day from morning to fireworks. 33,000+ views on YouTube.</p></header>
+<section id="events"><h2>Events, festivals and travel</h2><p>Real days, real crowds, phone footage. Each film is built around one story, with location sound kept in.</p><div class="grid" id="g1"></div></section>
+<section id="brand" class="dark"><h2>PresencePilot: brand videos</h2><p>Animated reels for PresencePilot, a LinkedIn and job-search brand. I handle hook, script, animation, voice, captions and publishing. 1.5 lakh+ Instagram views across its first 100 reels.</p><div class="grid" id="g2"></div></section>
+<section id="reels"><h2>Fitness and family reels</h2><p>Get Fit With Pawan, my own channel, shot and edited end to end.</p><div class="grid" id="g3"></div></section>
+<section id="long" style="padding-top:0"><h2>Long YouTube videos</h2><p>Tutorials and explainers cut from screen recordings and voice-over. Smart Traders Hub has 7,400+ subscribers.</p><div class="grid wide" id="g4"></div></section>
+<section class="dark"><h2>What I bring to an edit</h2><div class="do">
+<div><h3>Picture</h3><p>Story-led cutting, cuts on the beat, 9:16 framing, colour grading, skin retouch, captions in Hindi, Hinglish and English, covers and end cards.</p></div>
+<div><h3>Sound</h3><p>Music choice, sound effects, clean voice, real location sound, and levels balanced for phones.</p></div>
+<div><h3>Software</h3><p>Premiere Pro, After Effects, Photoshop, DaVinci Resolve and Fusion, Filmora, OBS Studio.</p></div></div></section>
+<footer id="contact"><h2>Available immediately, based in Indore</h2>
+<p>Email: <a href="mailto:patidarpawan1@gmail.com">patidarpawan1@gmail.com</a></p>
+<p><a href="https://www.instagram.com/pawanpatidar.official/">Instagram</a> &nbsp; <a href="https://www.youtube.com/@getfitwithpawan">Fitness YouTube</a> &nbsp; <a href="https://www.youtube.com/@smart_traders_hub">Trading YouTube</a> &nbsp; <a href="https://www.youtube.com/@presencepilot">PresencePilot YouTube</a></p>
+<p class="note">View counts checked in December 2026.</p></footer>
+<script>{
+const yt='https://www.youtube.com/shorts/',w='https://www.youtube.com/watch?v=',ig='https://www.instagram.com/reel/';
+const sets={
+g1:[['ig_Df40LndDraD',ig+'Df40LndDraD/','Sanwaliya Seth temple','55,000+ views','Travel film with narration and titles'],['6ia_k_i5TrE',yt+'6ia_k_i5TrE','Govardhan and the running bulls','26,000+ views','Festival action, crowd sound'],['pj0k0zrrZQ8',yt+'pj0k0zrrZQ8','Roop Chaudas mehendi','5,000+ views','Night tradition, family at the centre'],['E5z-IocItYE',yt+'E5z-IocItYE','The bull race','4,700+ views','Fast cut, village crowd']],
+g2:[['ig_Dgc4VUASMxa',ig+'Dgc4VUASMxa/','47 applications in one night','57,000+ views','Animated comedy with a lesson'],['ig_DgHzGZmBUaS',ig+'DgHzGZmBUaS/','Falling into a background check','6,100+ views','Point-of-view story'],['ig_DgkY_M6K7_Q',ig+'DgkY_M6K7_Q/','Interviewer typing fast?','4,600+ views','Two-character scene'],['x2-Ve0TX_Io',yt+'x2-Ve0TX_Io','Win a group discussion','2,400+ views','How-to Short']],
+g3:[['ig_DMFyr3sziyJ',ig+'DMFyr3sziyJ/','Ditch the wheat','22.7 lakh views','1 lakh+ shares'],['ig_DcEMZ48lmX4',ig+'DcEMZ48lmX4/','Wheat in Indian food','3.48 lakh views','49 seconds average watch time'],['cnuiMbklfK0',w+'cnuiMbklfK0','A day at the fair','11,000+ views','Family vlog'],['DRO_vWF_pbI',yt+'DRO_vWF_pbI','Salt hides in the packet','2,100+ views','Animated health reel']],
+g4:[['quIRyCblZnQ',w+'quIRyCblZnQ','Live option chain in Excel','19,000+ views','11-minute tutorial'],['aPGIxmM_r6E',w+'aPGIxmM_r6E','Option strategy builder','14,000+ views','23-minute series opener'],['mTfZSkCfE4o',w+'mTfZSkCfE4o','200 apply, 0 call','PresencePilot','Animated long video']]};
+for(const k in sets)document.getElementById(k).innerHTML=sets[k].map(([i,u,t,v,d])=>`<a class="card" href="${u}"><img loading="lazy" src="img/${i}.jpg" alt=""><h3>${t}</h3><b>${v}</b><span>${d}</span></a>`).join('');
+}</script></body></html>
